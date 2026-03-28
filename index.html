@@ -85,7 +85,7 @@ body{
 /* ── COMPANY CARDS ── */
 .co-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-bottom:44px}
 .co-card{background:var(--steel-m);border:1px solid var(--border);padding:24px;position:relative}
-.co-card::after{content:'';position:absolute;bottom:0;right:0;left:0;height:2px;background:linear-gradient(90deg,var(--gold),transparent)}
+.co-card::after{content:'absolute;bottom:0;right:0;left:0;height:2px;background:linear-gradient(90deg,var(--gold),transparent)'}
 .co-flag{font-size:26px;margin-bottom:10px}
 .co-name{font-size:17px;font-weight:700;margin-bottom:2px}
 .co-country{font-size:11px;color:var(--gold);letter-spacing:1px;margin-bottom:14px}
@@ -211,7 +211,6 @@ footer{background:#080A10;border-top:1px solid var(--border);padding:44px 40px;t
 </head>
 <body>
 
-<!-- ══════════ COVER ══════════ -->
 <div class="cover">
   <div class="cover-grid"></div>
   <div class="cover-ring"></div><div class="cover-ring"></div><div class="cover-ring"></div>
@@ -236,7 +235,6 @@ footer{background:#080A10;border-top:1px solid var(--border);padding:44px 40px;t
   </div>
 </div>
 
-<!-- ══════════ SECTION 1: EXECUTIVE SUMMARY ══════════ -->
 <div class="bg-dark">
 <div class="section">
   <div class="sec-hdr">
@@ -249,59 +247,58 @@ footer{background:#080A10;border-top:1px solid var(--border);padding:44px 40px;t
     <div class="kpi-card">
       <div class="kpi-num">36–37%</div>
       <div class="kpi-lbl">هامش الربح الإجمالي للشركات الرائدة</div>
-      <div class="kpi-note">Mueller Water 36.1% سنوياً — Electrosteel 17.7% EBITDA</div>
+      <div class="kpi-note">Mueller Water 36.1% سنوياً — الإفصاحات المرجعية</div>
     </div>
     <div class="kpi-card">
       <div class="kpi-num">15–23%</div>
       <div class="kpi-lbl">نطاق EBITDA المستهدف استراتيجياً</div>
-      <div class="kpi-note">المعيار الذهبي للقطاع — Mueller تقود بـ 22.8% سنوياً</div>
+      <div class="kpi-note">نموذج القيادة للقطاع — Mueller تقود بـ 22.8% سنوياً</div>
     </div>
     <div class="kpi-card">
-      <div class="kpi-num">+35%</div>
-      <div class="kpi-lbl">هامش أغطية المناهل الذكية (IoT)</div>
-      <div class="kpi-note">الفرصة الاستراتيجية الكبرى أمام مصنع النهدي</div>
+      <div class="kpi-num">~35%</div>
+      <div class="kpi-lbl">هامش مستهدف للحلول الذكية (IoT)</div>
+      <div class="kpi-note">تشير التقديرات لفرصة استراتيجية كبرى أمام مصنع النهدي</div>
     </div>
   </div>
 
   <p style="font-size:15px;color:var(--white-70);line-height:2.2;margin-bottom:28px">
-    تستند الإفصاحات المالية الدولية إلى نهج موحّد: الشركات التي تتحوّل من "بيع منتجات" إلى "تقديم حلول" ترفع هوامشها بشكل دراماتيكي — Mueller رفعت هامشها الإجمالي بـ <strong style="color:var(--gold)">380 نقطة أساس</strong> بقرار تسعير واحد. وفي ظل الطفرة غير المسبوقة لمشاريع البنية التحتية السعودية (رؤية 2030، روشن، سكني، نيوم، شركة المياه الوطنية)، يقف مصنع النهدي أمام فرصة تاريخية لا تتكرر — بشرط التحرك قبل أن تُنهي الشركات الهندية تجهيز منشآتها المحلية.
+    تستند الإفصاحات المالية الدولية إلى نهج موحّد: الشركات التي تتحوّل من "بيع منتجات" إلى "تقديم حلول" ترفع هوامشها بشكل ملموس — Mueller رفعت هامشها الإجمالي بـ <strong style="color:var(--gold)">380 نقطة أساس</strong>. وفي ظل الطفرة غير المسبوقة لمشاريع البنية التحتية السعودية (رؤية 2030، روشن، سكني، نيوم، شركة المياه الوطنية)، يقف مصنع النهدي أمام فرصة استراتيجية، مما يستدعي التحرك الاستباقي قبل تكثيف التواجد المحلي للشركات الأجنبية.
   </p>
 
   <div class="strength-grid">
     <div class="str-card">
       <div class="str-icon">🏆</div>
-      <div class="str-title">ميزة المحلية — لا تُشترى بالمال</div>
-      <div class="str-body">30 عاماً من الحضور المؤسسي، شبكة علاقات حكومية وشبه حكومية، وشهادات جودة محلية معتمدة. هذه الميزة التنافسية يستحيل على الوافدين الجدد بناؤها في سنتين.</div>
+      <div class="str-title">ميزة المحلية — أصل غير ملموس</div>
+      <div class="str-body">30 عاماً من الحضور المؤسسي، شبكة علاقات حكومية وشبه حكومية، وشهادات جودة محلية معتمدة. هذه الميزة التنافسية تمنح أفضلية يصعب على الوافدين الجدد مضاهاتها على المدى القصير.</div>
     </div>
     <div class="str-card">
       <div class="str-icon">📜</div>
       <div class="str-title">جودة معتمدة بمعايير دولية</div>
-      <div class="str-body">شهادات ISO 9001، OHSAS 18001، SASO، والامتثال الكامل لمعايير BS وEN124. هذه المنظومة المعيارية تقصي الموردين غير المؤهلين من المناقصات الكبرى.</div>
+      <div class="str-body">شهادات ISO 9001، OHSAS 18001، SASO، والامتثال الكامل لمعايير BS وEN124. هذه المنظومة المعيارية تمثل متطلباً حاسماً في المناقصات الكبرى.</div>
     </div>
     <div class="str-card">
       <div class="str-icon">⚡</div>
-      <div class="str-title">نافذة الفرصة تتضيق — 18 شهراً</div>
-      <div class="str-body">Super Iron Foundry الهندية أعلنت عقد إيجار أرض لمصنع في المملكة. التحرك الاستباقي بالتوسع وتأمين العقود الكبرى قبل دخولها هو القرار الاستراتيجي الأهم للمجلس اليوم.</div>
+      <div class="str-title">مؤشرات على نافذة زمنية حرجة</div>
+      <div class="str-body">تشير التحركات الأخيرة (مثل مساعي Super Iron Foundry الهندية لتأسيس منشأة محلية) إلى نافذة تنافسية تقدر استرشادياً بـ 18-24 شهراً. التحرك الاستباقي لترسيخ العقود يعد أولوية قصوى.</div>
     </div>
     <div class="str-card">
       <div class="str-icon">🌐</div>
-      <div class="str-title">سوق في طفرة — الطلب تاريخي</div>
-      <div class="str-body">مشاريع رؤية 2030 تمثل أكبر موجة طلب على منتجات المسبوكات الحديدية في تاريخ المملكة. الشركات الهندية تدرس الدخول لأنها ترى ما يمكن أن يراه المصنع في بياناتها المالية.</div>
+      <div class="str-title">سوق في طفرة — نمو الطلب</div>
+      <div class="str-body">مشاريع رؤية 2030 تمثل موجة طلب قوية على منتجات المسبوكات. دراسة الشركات الأجنبية للسوق السعودي تنطلق من هذه المؤشرات المالية المشجعة.</div>
     </div>
   </div>
 
   <div style="margin-top:8px">
     <p style="font-size:14px;font-weight:700;color:var(--gold);margin-bottom:12px">🎯 فرص سريعة التنفيذ (Quick Wins)</p>
     <ul class="qw-list">
-      <li><strong>المشاريع المرجعية:</strong> إضافة قائمة بأبرز المشاريع المنفذة (روشن، شركة المياه، الأمانات) في الملف التعريفي يرفع ثقة العملاء الحكوميين بشكل فوري وملموس.</li>
-      <li><strong>المحتوى المحلي:</strong> توثيق وإبراز نسبة المحتوى المحلي بشهادة رسمية. هذه الورقة هي الأداة الأقوى لقصر المناقصات الكبرى على الموردين المحليين.</li>
-      <li><strong>مراجعة التسعير:</strong> مراجعة عقود التوريد الجارية مع كبار العملاء للتحقق من أن الهوامش تتجاوز 15% EBITDA — وإلا فهي عقود تُشغّل المصنع دون بناء ثروة.</li>
+      <li><strong>المشاريع المرجعية:</strong> إضافة قائمة بأبرز المشاريع المنفذة (روشن، شركة المياه، الأمانات) في الملف التعريفي لدعم الموثوقية المؤسسية.</li>
+      <li><strong>المحتوى المحلي:</strong> توثيق وإبراز نسبة المحتوى المحلي بشهادة رسمية، كأداة تنافسية رئيسية في العطاءات الحكومية.</li>
+      <li><strong>مراجعة التسعير:</strong> تقييم دوري لعقود التوريد الجارية لضمان توافق الهوامش التشغيلية مع الأهداف الاستراتيجية (مستهدفات 15% EBITDA كحد أدنى مرجعي).</li>
     </ul>
   </div>
 </div>
 </div>
 
-<!-- ══════════ SECTION 2: BENCHMARK TABLE ══════════ -->
 <div class="bg-mid">
 <div class="section">
   <div class="sec-hdr">
@@ -310,7 +307,6 @@ footer{background:#080A10;border-top:1px solid var(--border);padding:44px 40px;t
   </div>
   <div class="gold-line"></div>
 
-  <!-- شرح رموز البورصات -->
   <div class="exchange-legend">
     <span class="ex-item"><strong>NYSE</strong> — بورصة نيويورك الأمريكية (New York Stock Exchange)</span>
     <span class="ex-item"><strong>SIX</strong> — البورصة السويسرية (Swiss Exchange)</span>
@@ -328,7 +324,7 @@ footer{background:#080A10;border-top:1px solid var(--border);padding:44px 40px;t
         <th>Georg Fischer 🇨🇭<br><small style="font-weight:400;opacity:.8">البورصة السويسرية: FI-N</small></th>
         <th>Electrosteel 🇮🇳<br><small style="font-weight:400;opacity:.8">البورصة الهندية: ELECTCAST</small></th>
         <th>Jayaswal Neco 🇮🇳<br><small style="font-weight:400;opacity:.8">البورصة الهندية: JAYNECOIND</small></th>
-        <th>Super Iron ⚡ 🇮🇳<br><small style="font-weight:400;opacity:.8">بورصة بومباي — يستهدف السعودية</small></th>
+        <th>Super Iron ⚡ 🇮🇳<br><small style="font-weight:400;opacity:.8">بورصة بومباي</small></th>
         <th>Burçelik 🇹🇷<br><small style="font-weight:400;opacity:.8">بورصة إسطنبول: BURCE</small></th>
         <th class="nahdi-th">⭐ مصنع النهدي 🇸🇦<br><small style="font-weight:500;opacity:.9">أدخل أرقامك ↓</small></th>
       </tr>
@@ -376,8 +372,8 @@ footer{background:#080A10;border-top:1px solid var(--border);padding:44px 40px;t
         <td>هامش الربح الإجمالي</td>
         <td><span class="pill p-g">36.1% (سنوي)</span></td>
         <td><span class="pill p-o">غير مفصل</span></td>
-        <td><span class="pill p-g">17.7% EBITDA</span></td>
-        <td><span class="pill p-gold">15.6% EBITDA</span></td>
+        <td><span class="pill p-o">غير مفصل</span></td>
+        <td><span class="pill p-o">غير مفصل</span></td>
         <td><span class="pill p-o">غير متاح</span></td>
         <td><span class="pill p-gold">24.8% (إجمالي 2024)</span></td>
         <td class="nahdi-td" id="td-gm">—</td>
@@ -386,9 +382,9 @@ footer{background:#080A10;border-top:1px solid var(--border);padding:44px 40px;t
         <td>هامش EBITDA</td>
         <td><span class="pill p-g">22.8% ★ (سنوي)</span></td>
         <td><span class="pill p-gold">13.4%</span></td>
-        <td><span class="pill p-gold">17.7%</span></td>
+        <td><span class="pill p-g">17.7%</span></td>
         <td><span class="pill p-gold">15.6%</span></td>
-        <td><span class="pill p-o">~6.9%</span></td>
+        <td><span class="pill p-o">~6.9% (تقديري)</span></td>
         <td><span class="pill p-r">سالب 2025 ▼</span></td>
         <td class="nahdi-td" id="td-ebitda">—</td>
       </tr>
@@ -414,11 +410,11 @@ footer{background:#080A10;border-top:1px solid var(--border);padding:44px 40px;t
       </tr>
       <tr>
         <td>التوجه الاستراتيجي</td>
-        <td style="font-size:12px">حلول ذكية + رفع الأسعار</td>
-        <td style="font-size:12px">استدامة + خفض التكاليف</td>
+        <td style="font-size:12px">حلول ذكية + تحسين تسعير</td>
+        <td style="font-size:12px">استدامة + كفاءة تشغيلية</td>
         <td style="font-size:12px">توسع تصديري</td>
         <td style="font-size:12px">تخفيض ديون + هيكلة</td>
-        <td style="font-size:12px;color:#E67E22"><strong>⚡ مصنع جديد في السعودية</strong></td>
+        <td style="font-size:12px;color:#E67E22"><strong>⚡ مساعي تواجد محلي</strong></td>
         <td style="font-size:12px">تعافٍ من التضخم</td>
         <td class="nahdi-td" style="font-size:12px">يُحدد من المجلس</td>
       </tr>
@@ -427,13 +423,12 @@ footer{background:#080A10;border-top:1px solid var(--border);padding:44px 40px;t
   </div>
 
   <div class="note-box">
-    <strong style="color:var(--gold)">ملاحظات الأرقام:</strong> جميع الأرقام مأخوذة من الإفصاحات الرسمية على البورصات المذكورة. الإيرادات محوّلة للريال السعودي بأسعار الصرف في مارس 2026 (1 USD = 3.75 SAR، 1 CHF = 4.22 SAR، 1 INR = 0.044 SAR، 1 TRY = 0.093 SAR) مع الإبقاء على العملة الأصلية بين قوسين للمرجعية. | Georg Fischer: إيرادات CHF 2.99B خاصة بقسم Flow المقارن فقط. | Burçelik: أرقام 2024 لأن نتائج 2025 الكاملة تُظهر خسارة بسبب التضخم التركي.
+    <strong style="color:var(--gold)">ملاحظات معيارية:</strong> الأرقام مستمدة من الإفصاحات الرسمية على البورصات المذكورة. تم فصل الربح الإجمالي (Gross Margin) عن الدخل قبل الفوائد والضرائب والإهلاك والاستهلاك (EBITDA) التزاماً بالمعايير المحاسبية. الإيرادات محوّلة للريال السعودي بأسعار الصرف في مارس 2026 مع الإبقاء على العملة الأصلية المرجعية. إيرادات Georg Fischer مخصصة لقسم Flow. نتائج Burçelik معتمدة على 2024 نظراً لتأثر نتائج 2025 بظروف التضخم المحلي.
   </div>
 
-  <!-- ── INTERACTIVE INPUT SECTION ── -->
   <div class="input-section" style="margin-top:36px">
-    <div class="input-title">📊 أدخل أرقام مصنع النهدي — تظهر المقارنة فوراً</div>
-    <div class="input-sub">أدخل أرقاماً من آخر ميزانية سنوية (بأي عملة — الهوامش ستُقارن كنسب مئوية)</div>
+    <div class="input-title">📊 محاكاة المقارنة المعيارية لمصنع النهدي</div>
+    <div class="input-sub">أدخل بيانات آخر ميزانية مدققة (العملة غير مؤثرة في حساب الهوامش النسبية)</div>
 
     <div class="input-grid">
       <div class="input-item">
@@ -453,10 +448,10 @@ footer{background:#080A10;border-top:1px solid var(--border);padding:44px 40px;t
         <input type="number" id="inp-np" placeholder="مثال: 5000000" min="0">
       </div>
     </div>
-    <button class="calc-btn" onclick="calculate()">احسب المقارنة تلقائياً ◄</button>
+    <button class="calc-btn" onclick="calculate()">تنفيذ المقارنة التحليلية ◄</button>
 
     <div class="results-panel" id="results">
-      <p style="font-size:14px;font-weight:700;color:var(--gold);margin:20px 0 14px">📈 نتائج مصنع النهدي</p>
+      <p style="font-size:14px;font-weight:700;color:var(--gold);margin:20px 0 14px">📈 نتائج الأداء التشغيلي والمالي</p>
       <div class="res-grid">
         <div class="res-card">
           <div class="res-num" id="r-gm">—</div>
@@ -472,7 +467,7 @@ footer{background:#080A10;border-top:1px solid var(--border);padding:44px 40px;t
         </div>
         <div class="res-card" style="background:rgba(201,168,76,.08);border-color:var(--gold)">
           <div class="res-num" id="r-score" style="font-size:18px">—</div>
-          <div class="res-lbl">التقييم الإجمالي</div>
+          <div class="res-lbl">مؤشر الأداء المعياري</div>
         </div>
       </div>
 
@@ -482,10 +477,10 @@ footer{background:#080A10;border-top:1px solid var(--border);padding:44px 40px;t
           <tr>
             <th>المؤشر</th>
             <th>مصنع النهدي</th>
-            <th>Mueller (الأفضل)</th>
-            <th>الهدف الأدنى (15%)</th>
-            <th>الفجوة</th>
-            <th>التوصية</th>
+            <th>Mueller (النموذج)</th>
+            <th>الهدف الإرشادي (15%)</th>
+            <th>الفارق</th>
+            <th>التوصية الاسترشادية</th>
           </tr>
         </thead>
         <tbody id="gap-tbody"></tbody>
@@ -498,17 +493,15 @@ footer{background:#080A10;border-top:1px solid var(--border);padding:44px 40px;t
 </div>
 </div>
 
-<!-- ══════════ SECTION 3: PEER ANALYSIS ══════════ -->
 <div class="bg-light">
 <div class="section">
   <div class="sec-hdr">
     <div class="sec-num">03</div>
-    <div class="sec-ttl"><h2>التحليل التفصيلي لكل شركة</h2><p>PEER INTELLIGENCE — الدروس والدلالات لمجلس النهدي</p></div>
+    <div class="sec-ttl"><h2>التحليل التفصيلي للشركات النظيرة</h2><p>PEER INTELLIGENCE — مؤشرات داعمة لقرارات المجلس</p></div>
   </div>
   <div class="gold-line"></div>
 
   <div class="co-grid">
-    <!-- Mueller -->
     <div class="co-card">
       <div class="co-flag">🇺🇸</div>
       <div class="co-name">Mueller Water Products</div>
@@ -521,11 +514,10 @@ footer{background:#080A10;border-top:1px solid var(--border);padding:44px 40px;t
         <div class="bar-lbl"><span>EBITDA السنوي</span><span>22.8%</span></div>
         <div class="bar-t"><div class="bar-f f-green" style="width:76%"></div></div>
       </div>
-      <div class="co-insight"><strong>القرار الذي غيّر كل شيء:</strong> Mueller رفعت هامشها بـ 380 نقطة أساس خلال سنة واحدة بقرار إداري واحد — رفع الأسعار والتحول نحو Smart Metering. هذا قابل للتطبيق في جدة لو صدر قرار مجلس بالاتجاه نحو الحلول لا المنتجات.</div>
+      <div class="co-insight"><strong>تحول استراتيجي مؤثر:</strong> Mueller عززت هوامشها التشغيلية من خلال تبني نماذج تسعير ديناميكية والتركيز على حلول القياس الذكية (Smart Metering). يُعد هذا المسار خياراً مطروحاً لمجالس الإدارة الساعية لرفع القيمة المضافة.</div>
       <div class="co-source">المصدر: إفصاح NYSE — نوفمبر 2025 وفبراير 2026</div>
     </div>
 
-    <!-- Georg Fischer -->
     <div class="co-card">
       <div class="co-flag">🇨🇭</div>
       <div class="co-name">Georg Fischer — GF Flow Solutions</div>
@@ -533,16 +525,15 @@ footer{background:#080A10;border-top:1px solid var(--border);padding:44px 40px;t
       <div class="mrow"><span class="mkey">إيرادات قسم Flow 2025</span><span class="mval">~12.6 مليار ريال <small style="font-size:11px;opacity:.6">(CHF 2.99B)</small></span></div>
       <div class="mrow"><span class="mkey">هامش EBITDA</span><span class="mval" style="color:var(--gold)">13.4%</span></div>
       <div class="mrow"><span class="mkey">صافي الربح (مجموعة)</span><span class="mval" style="color:var(--green)">~435 مليون ريال <small style="font-size:11px;opacity:.6">(CHF 103M)</small></span></div>
-      <div class="mrow"><span class="mkey">التوجه</span><span class="mval" style="font-size:12px">Sustainability + Cost</span></div>
+      <div class="mrow"><span class="mkey">التوجه</span><span class="mval" style="font-size:12px">استدامة + كفاءة تكاليف</span></div>
       <div class="bar-w">
         <div class="bar-lbl"><span>EBITDA</span><span>13.4%</span></div>
         <div class="bar-t"><div class="bar-f f-gold" style="width:45%"></div></div>
       </div>
-      <div class="co-insight"><strong>الدرس:</strong> GF تخفّض التكاليف التشغيلية بشكل ممنهج مع التركيز على الاستدامة كأداة تسعير. هامشها مستقر لأنها لا تتسابق على الكميات — بل على القيمة.</div>
+      <div class="co-insight"><strong>مؤشر الكفاءة:</strong> الشركة تتبنى نهجاً منضبطاً لضبط التكاليف التشغيلية مع استخدام معايير "الاستدامة" كأداة تسويقية تبرر التسعير الممتاز.</div>
       <div class="co-source">المصدر: إفصاح SIX — فبراير 2026</div>
     </div>
 
-    <!-- Electrosteel -->
     <div class="co-card">
       <div class="co-flag">🇮🇳</div>
       <div class="co-name">Electrosteel Castings</div>
@@ -555,11 +546,10 @@ footer{background:#080A10;border-top:1px solid var(--border);padding:44px 40px;t
         <div class="bar-lbl"><span>هامش EBITDA</span><span>17.7%</span></div>
         <div class="bar-t"><div class="bar-f f-green" style="width:59%"></div></div>
       </div>
-      <div class="co-insight"><strong>الأداء الهيكلي:</strong> Electrosteel تُحقق هامش EBITDA 17.7% على مدار السنة الكاملة — مؤشر قوي على كفاءة التشغيل في صناعة أنابيب الحديد الدكتايل. الشركة تُخطط للتوسع التصديري بثقة.</div>
+      <div class="co-insight"><strong>الأداء الهيكلي:</strong> تحقيق الشركة لهامش تشغيلي مقارب لـ 18% يعكس قدرة عالية على ضبط تكاليف الإنتاج في صناعة كثيفة الاستهلاك، مما يدعم خططها التوسعية الموجهة للتصدير.</div>
       <div class="co-source">المصدر: إفصاح NSE/BSE — FY2025 (مارس 2025)</div>
     </div>
 
-    <!-- Jayaswal -->
     <div class="co-card">
       <div class="co-flag">🇮🇳</div>
       <div class="co-name">Jayaswal Neco Industries</div>
@@ -567,33 +557,31 @@ footer{background:#080A10;border-top:1px solid var(--border);padding:44px 40px;t
       <div class="mrow"><span class="mkey">الإيرادات FY2025</span><span class="mval">~2.6 مليار ريال <small style="font-size:11px;opacity:.6">(₹6,012 كرور)</small></span></div>
       <div class="mrow"><span class="mkey">هامش EBITDA</span><span class="mval" style="color:var(--gold)">15.6%</span></div>
       <div class="mrow"><span class="mkey">صافي الربح FY2025</span><span class="mval" style="color:var(--gold)">~50 مليون ريال <small style="font-size:11px;opacity:.6">(₹113 كرور)</small></span></div>
-      <div class="mrow"><span class="mkey">الأولوية</span><span class="mval" style="font-size:12px">تخفيض الديون</span></div>
+      <div class="mrow"><span class="mkey">الأولوية</span><span class="mval" style="font-size:12px">إعادة هيكلة الديون</span></div>
       <div class="bar-w">
         <div class="bar-lbl"><span>EBITDA</span><span>15.6%</span></div>
         <div class="bar-t"><div class="bar-f f-gold" style="width:52%"></div></div>
       </div>
-      <div class="co-insight"><strong>الوضع:</strong> ربحية تشغيلية تعافت لكن عبء الدين يُثقل صافي الأرقام. تُركّز على خفض الرافعة وتحسين التدفق النقدي. نموذج يُذكّر بأن الربحية التشغيلية وحدها غير كافية دون هيكل تمويلي سليم.</div>
+      <div class="co-insight"><strong>التوازن المالي:</strong> نموذج يبرز أهمية الهيكل التمويلي السليم؛ فرغم الربحية التشغيلية المعقولة، يستمر عبء المديونية بالضغط على صافي الأرباح.</div>
       <div class="co-source">المصدر: إفصاح NSE/BSE — FY2025 (مارس 2025)</div>
     </div>
 
-    <!-- Super Iron -->
     <div class="co-card" style="border-color:rgba(230,126,34,.4)">
       <div class="co-flag">🇮🇳</div>
       <div class="co-name">Super Iron Foundry</div>
-      <div class="co-country" style="color:var(--red)">بورصة بومباي (BSE): 544381 — ⚡ منافس مباشر قادم للسعودية</div>
+      <div class="co-country" style="color:var(--red)">بورصة بومباي (BSE): 544381 — ⚡ مؤشرات استهداف الإقليم</div>
       <div class="mrow"><span class="mkey">الإيرادات FY2025</span><span class="mval">~70 مليون ريال <small style="font-size:11px;opacity:.6">(₹158.7 كرور)</small></span></div>
-      <div class="mrow"><span class="mkey">هامش EBITDA</span><span class="mval" style="color:var(--gold)">~6.9%</span></div>
+      <div class="mrow"><span class="mkey">هامش EBITDA</span><span class="mval" style="color:var(--gold)">~6.9% (تقديري)</span></div>
       <div class="mrow"><span class="mkey">صافي الربح FY2025</span><span class="mval" style="color:var(--green)">~8 مليون ريال <small style="font-size:11px;opacity:.6">(₹18.6 كرور)</small></span></div>
-      <div class="mrow"><span class="mkey">الإجراء الأخطر</span><span class="mval" style="font-size:12px;color:var(--red)">عقد أرض 10 سنوات — السعودية</span></div>
+      <div class="mrow"><span class="mkey">المؤشر التوسعي</span><span class="mval" style="font-size:12px;color:var(--red)">توقيع عقد أرض صناعية مستهدفة</span></div>
       <div class="bar-w">
         <div class="bar-lbl"><span>EBITDA</span><span>~6.9%</span></div>
         <div class="bar-t"><div class="bar-f f-orange" style="width:23%"></div></div>
       </div>
-      <div class="co-alert"><strong>🚨 إنذار مبكر:</strong> حجمها الحالي صغير وقريب من حجم مصنع النهدي — لكن حضورها المحلي خلال 18-24 شهراً سيُغيّر ديناميكية التسعير في قطاعات بعينها. نافذة التحرك الاستباقي لمصنع النهدي تضيق كل شهر.</div>
+      <div class="co-alert"><strong>🚨 تنبيه استراتيجي:</strong> رغم صغر حجمها المالي نسبياً، إلا أن مؤشرات سعيها للتواجد المحلي قد تغير من ديناميكيات التنافس في المستقبل القريب. الاستباقية في بناء تحالفات محلية تعد خطوة حكيمة.</div>
       <div class="co-source">المصدر: إفصاح BSE — FY2025 (مارس 2025)</div>
     </div>
 
-    <!-- Burçelik -->
     <div class="co-card">
       <div class="co-flag">🇹🇷</div>
       <div class="co-name">Burçelik — Bursa Çelik Döküm</div>
@@ -606,108 +594,106 @@ footer{background:#080A10;border-top:1px solid var(--border);padding:44px 40px;t
         <div class="bar-lbl"><span>هامش إجمالي 2024</span><span>24.8%</span></div>
         <div class="bar-t"><div class="bar-f f-gold" style="width:33%"></div></div>
       </div>
-      <div class="co-insight"><strong>الدرس لمجلس النهدي:</strong> الشركة التي تفشل في مراجعة تسعيرها بما يواكب التضخم وتكاليف الطاقة تنتهي هنا. مراجعة التسعير ليست مفاوضة تجارية — بل قرار حوكمة لا يقبل التأجيل.</div>
+      <div class="co-insight"><strong>دلالات استرشادية:</strong> تُظهر هذه الحالة أهمية المراجعة الدورية لنماذج التسعير لمواكبة متغيرات تكلفة المواد والطاقة وتجنب تآكل الهوامش.</div>
       <div class="co-source">المصدر: إفصاح KAP/BIST — 2024 (منصة الإفصاح التركية الرسمية)</div>
     </div>
   </div>
 </div>
 </div>
 
-<!-- ══════════ SECTION 4: RECOMMENDATIONS ══════════ -->
 <div class="bg-dark">
 <div class="section">
   <div class="sec-hdr">
     <div class="sec-num">04</div>
-    <div class="sec-ttl"><h2>التوصيات الاستراتيجية لمجلس الإدارة</h2><p>BOARD-LEVEL STRATEGIC RECOMMENDATIONS</p></div>
+    <div class="sec-ttl"><h2>التوصيات الاستراتيجية الاسترشادية</h2><p>BOARD-LEVEL STRATEGIC CONSIDERATIONS</p></div>
   </div>
   <div class="gold-line"></div>
 
   <div class="rec-card p1">
     <div class="rec-num">01</div>
     <div>
-      <div class="rec-title">مراجعة تسعير العقود — استهداف هامش EBITDA بين 15%–20%</div>
-      <div class="rec-body">كل عقد توريد لا يحقق هامش EBITDA 15% على الأقل هو عقد يُشغّل المصنع ويستنزف رأس المال العامل دون بناء ثروة حقيقية. يُوصى بتكليف الإدارة المالية بمراجعة شاملة لمحفظة العقود الجارية مع العملاء الكبار (شركة المياه، الأمانات، مقاولو روشن وسكني) وتحديد العقود التي تقل هوامشها عن الحد الأدنى.</div>
-      <span class="tag t-im">أولوية فورية</span>
-      <span class="tag t-im">قرار المجلس</span>
+      <div class="rec-title">مراجعة تسعير العقود الرئيسية — بهدف استدامة الهوامش</div>
+      <div class="rec-body">يُنصح بتكليف الإدارة المالية بإجراء تقييم شامل لمحفظة العقود الجارية والتأكد من توافقها مع المستهدفات التشغيلية (EBITDA بمتوسط 15%). يُسهم ذلك في حماية رأس المال العامل وتوجيه الموارد نحو المشاريع ذات العائد الأعلى.</div>
+      <span class="tag t-im">أولوية عالية</span>
+      <span class="tag t-im">للمراجعة التنفيذية</span>
     </div>
   </div>
 
   <div class="rec-card p2">
     <div class="rec-num">02</div>
     <div>
-      <div class="rec-title">تشكيل "لجنة استثمار وتطوير أعمال" منبثقة عن المجلس</div>
-      <div class="rec-body">مأسسة التفكير الاستراتيجي والانتقال من ردة الفعل إلى صناعة الفرص. اللجنة تُعنى بدراسة التوسع الإنتاجي، الاستحواذ على منافسين أصغر، أو الدخول في شراكات تقنية — مع تخصيص ميزانية أولية لدراسات الجدوى. نافذة التحرك قبل دخول Super Iron Foundry لا تتجاوز 24 شهراً.</div>
-      <span class="tag t-im">قرار المجلس — 30 يوماً</span>
+      <div class="rec-title">دراسة تشكيل لجنة مختصة بتطوير الأعمال والاستثمار</div>
+      <div class="rec-body">بهدف مأسسة التوجه الاستراتيجي وتوسيع النطاق التشغيلي. يمكن للجنة تقييم فرص التوسع التكتيكي، أو بناء شراكات تقنية تدعم التحول من المنتجات التقليدية إلى حلول البنية التحتية.</div>
+      <span class="tag t-im">قرار استراتيجي محتمل</span>
     </div>
   </div>
 
   <div class="rec-card p3">
     <div class="rec-num">03</div>
     <div>
-      <div class="rec-title">التحول التدريجي نحو أغطية المناهل الذكية (Smart IoT Covers)</div>
-      <div class="rec-body">المدن الذكية لا تشتري "حديداً" — تشتري "منظومة". الأغطية المزوّدة بمستشعرات IoT لرصد السرقات والفيضانات وتسرب الغازات تحقق هوامش تتجاوز 35%. نيوم والقدية بدأت مواصفاتهما تشترط هذا النوع. الاقتراح: لجنة مشتركة (هندسة + مبيعات) لدراسة شراكة تقنية خلال 90 يوماً.</div>
-      <span class="tag t-med">أفق 12 شهراً</span>
-      <span class="tag t-med">تقني + استراتيجي</span>
+      <div class="rec-title">التقييم التدريجي لحلول المناهل المدمجة بتقنيات (IoT)</div>
+      <div class="rec-body">نظراً لتطور متطلبات المدن الذكية، تشير التقديرات إلى أن الأغطية المدمجة بتقنيات الرصد والاستشعار قد ترفع قيمة العطاء وتدعم تحقيق هوامش إجمالية واعدة قد تقارب الـ 35% حسب بعض النماذج المعيارية.</div>
+      <span class="tag t-med">أفق زمني متوسط</span>
+      <span class="tag t-med">تقني + تسويقي</span>
     </div>
   </div>
 
   <div class="rec-card p4">
     <div class="rec-num">04</div>
     <div>
-      <div class="rec-title">تكثيف استهداف مناقصات رؤية 2030 بورقة المحتوى المحلي</div>
-      <div class="rec-body">شهادة المحتوى المحلي الموثّقة هي الأداة الأقوى لقصر المناقصات الكبرى على الموردين المحليين وإقصاء الموردين الصينيين والهنود والأتراك. يُقترح إطلاق استراتيجية مبيعات أكثر استهدافاً لمقاولي المشاريع الحكومية مع إبراز هذه الشهادة كميزة تنافسية صريحة.</div>
-      <span class="tag t-im">فورية — فريق مبيعات</span>
+      <div class="rec-title">توظيف ميزة المحتوى المحلي في المناقصات التنموية</div>
+      <div class="rec-body">يمثل إثبات وتوثيق نسبة المحتوى المحلي ميزة تفضيلية قوية في المشاريع المرتبطة برؤية 2030. يُقترح دمج هذه الشهادات كعنصر محوري في عروض البيع المقدمة للمقاولين الرئيسيين.</div>
+      <span class="tag t-im">توجيه للمبيعات</span>
     </div>
   </div>
 
   <div class="rec-card p5">
     <div class="rec-num">05</div>
     <div>
-      <div class="rec-title">تحديث الواجهة المؤسسية — Profile، موقع، وملف رقمي</div>
-      <div class="rec-body">الملف التعريفي الحالي لا يبرز المشاريع المرجعية الكبرى ولا نسبة المحتوى المحلي. إضافة قائمة بأبرز عملاء رؤية 2030، التوجه نحو الاستدامة (إعادة تدوير الحديد)، وتحديث الرسائل التسويقية بلغة الأرقام — كل هذا يرفع ثقة العملاء الحكوميين والهيئات الملكية بشكل ملموس وفوري.</div>
-      <span class="tag t-str">90 يوماً — تنفيذي</span>
+      <div class="rec-title">تحديث الهوية المؤسسية وقنوات التواصل</div>
+      <div class="rec-body">تطوير الملف التعريفي لإبراز سابقة الأعمال والمشاريع المرجعية المؤثرة، مما ينعكس إيجاباً على تقييم المورد لدى الجهات الحكومية والمؤسسات الكبرى.</div>
+      <span class="tag t-str">مبادرة تسويقية</span>
     </div>
   </div>
 
-  <!-- Matrix -->
-  <h3 style="font-size:18px;font-weight:700;margin:44px 0 6px">مصفوفة الفرص والمخاطر — مصنع النهدي 2026</h3>
+  <h3 style="font-size:18px;font-weight:700;margin:44px 0 6px">مصفوفة الأولويات المقترحة للمناقشة — 2026</h3>
   <p style="font-size:12px;color:var(--gold);letter-spacing:1px;margin-bottom:4px">OPPORTUNITY-RISK MATRIX</p>
 
   <div class="matrix">
     <div class="mc mc-tl">
-      <div class="mc-ttl">افعلها الآن — فرص عالية الأولوية</div>
+      <div class="mc-ttl">مبادرات ذات أثر سريع</div>
       <ul class="mc-list">
-        <li>مراجعة تسعير العقود الجارية مع الكبار</li>
-        <li>استهداف مشاريع روشن وسكني بعروض مبكرة</li>
-        <li>الاعتماد في قوائم موردي الهيئة الملكية</li>
-        <li>توثيق نسبة المحتوى المحلي رسمياً</li>
+        <li>المراجعة المالية للعقود الكبرى الجارية</li>
+        <li>الاستهداف الاستباقي لمقاولي المشاريع التنموية</li>
+        <li>تحديث ملفات الموردين في الهيئات الملكية</li>
+        <li>تعظيم الاستفادة من شهادات المحتوى المحلي</li>
       </ul>
     </div>
     <div class="mc mc-tr">
-      <div class="mc-ttl">فرص استراتيجية بعيدة المدى</div>
+      <div class="mc-ttl">مسارات استراتيجية تنموية</div>
       <ul class="mc-list">
-        <li>تطوير Smart Cover بشراكة IoT</li>
-        <li>دراسة التصدير للخليج (الكويت، عُمان)</li>
-        <li>أتمتة المسبك وتقليل العمالة الكثيفة</li>
-        <li>برنامج محتوى محلي موثّق لرفع الحصص</li>
+        <li>استكشاف تطبيقات حلول الأغطية الذكية</li>
+        <li>دراسة التوسع التصديري المستهدف للخليج</li>
+        <li>تقييم خطط أتمتة جزئية للمسبك لدعم الكفاءة</li>
+        <li>مأسسة برامج دعم سلاسل الإمداد المحلية</li>
       </ul>
     </div>
     <div class="mc mc-bl">
-      <div class="mc-ttl">مخاطر تستوجب المراقبة</div>
+      <div class="mc-ttl">متغيرات تتطلب المتابعة</div>
       <ul class="mc-list">
-        <li>ارتفاع خردة الحديد دون تعديل تسعيري</li>
-        <li>ضغط المقاولين على شروط الدفع والتمديد</li>
-        <li>تأخر المشاريع الحكومية يُبطئ الطلب</li>
-        <li>ندرة كوادر مسبوكات الديكتايل</li>
+        <li>تقلبات أسعار الخردة والمواد الخام</li>
+        <li>شروط السداد ودورات التحصيل النقدي</li>
+        <li>جدولة المشاريع الحكومية وتأثيرها على الطلب</li>
+        <li>متطلبات استقطاب الكفاءات المتخصصة</li>
       </ul>
     </div>
     <div class="mc mc-br">
-      <div class="mc-ttl">مخاطر وجودية — قرار مجلس</div>
+      <div class="mc-ttl">نقاط ارتكاز تنافسية (للمجلس)</div>
       <ul class="mc-list">
-        <li>دخول Super Iron Foundry خلال 18-24 شهراً</li>
-        <li>شركات هندية أخرى تدرس السوق السعودي</li>
-        <li>خسارة عقد كبير لمنافس دون إجراء تصحيحي</li>
-        <li>عدم التوسع = خسارة مكانة المورّد المفضّل</li>
+        <li>مراقبة تحركات المنافسين الإقليميين للداخل</li>
+        <li>حماية الحصص السوقية مع كبار العملاء</li>
+        <li>ضمان المرونة الإنتاجية لمواكبة متطلبات السوق</li>
+        <li>الاستثمار في التميز التشغيلي لتعزيز الهوامش</li>
       </ul>
     </div>
   </div>
@@ -715,17 +701,16 @@ footer{background:#080A10;border-top:1px solid var(--border);padding:44px 40px;t
 </div>
 </div>
 
-<!-- ══════════ FOOTER ══════════ -->
 <footer>
   <div class="ft-logo">مصنع منيف عامر النهدي وشريكه للمسبوكات</div>
   <div class="ft-sub">MUNIF AMIR AL-NAHDI & PARTNER — Metal Industries Division — Jeddah, KSA</div>
   <div class="ft-div"></div>
   <div class="ft-disc">
-    هذا التقرير الاستشاري مُعدٌّ حصرياً لمجلس إدارة الشركة ويستند إلى القوائم المالية الرسمية المنشورة في بورصات NYSE (نيويورك) وSIX (سويسرا) وNSE وBSE (الهند) وBIST (تركيا) حتى مارس 2026. لا تمثّل البيانات توصية استثمارية، ولا يُغني هذا التقرير عن مراجعة مستقلة قبل اتخاذ قرارات جوهرية. أرقام مصنع النهدي تستلزم إدراجها من المصادر الداخلية لاستكمال تحليل الفجوة.
+    هذا التقرير الاستشاري مُعدٌّ لمجلس إدارة الشركة ويستند في إطاره المرجعي إلى القوائم المالية الرسمية المنشورة في البورصات الدولية حتى الربع الأول من عام 2026. تهدف البيانات المقدمة للمقارنة المعيارية ودعم اتخاذ القرار المؤسسي، ولا تُغني عن التقييم الداخلي المستقل.
   </div>
   <div class="ft-author">إعداد: نايف المحمدي</div>
   <div style="margin-top:16px;font-size:11px;color:rgba(201,168,76,.28);letter-spacing:2px">
-    PREPARED: MARCH 2026 — STRICTLY CONFIDENTIAL — FOR BOARD USE ONLY
+    PREPARED: MARCH 2026 — CONFIDENTIAL ADVISORY DOCUMENT
   </div>
 </footer>
 
@@ -739,7 +724,7 @@ function calculate(){
   const ebt = parseFloat(document.getElementById('inp-ebitda').value)||0;
   const np  = parseFloat(document.getElementById('inp-np').value)||0;
 
-  if(!rev || rev<=0){ alert('يُرجى إدخال الإيرادات أولاً'); return; }
+  if(!rev || rev<=0){ alert('يُرجى إدخال إجمالي الإيرادات أولاً'); return; }
 
   const gmPct  = gp/rev;
   const ebtPct = ebt/rev;
@@ -768,7 +753,7 @@ function calculate(){
   if(ebt>0){ ebtPct>=0.20?score+=34:ebtPct>=0.15?score+=28:ebtPct>=0.10?score+=15:score+=3; }
   if(np!=0){ npmPct>=0.10?score+=33:npmPct>=0.05?score+=18:score+=5; }
   const scoreEl = document.getElementById('r-score');
-  scoreEl.textContent = score+'% — '+(score>=75?'أداء قوي':score>=50?'أداء متوسط':score>=30?'يحتاج تحسين':'دون المستوى');
+  scoreEl.textContent = score+'% — '+(score>=75?'أداء قوي':score>=50?'أداء معتدل':score>=30?'يتطلب متابعة':'دون المستهدفات');
   scoreEl.className = 'res-num '+(score>=75?'res-good':score>=50?'res-warn':'res-bad');
 
   // Gap table
@@ -779,7 +764,7 @@ function calculate(){
       'هامش الربح الإجمالي',
       fmt(gmPct), '36.1%', '—',
       (g1>=0?'+':'')+g1+'%',
-      gmPct>=0.361 ? '✅ فوق Mueller' : gmPct>=0.25 ? '⚠️ دون Mueller بـ '+Math.abs(g1)+'%' : '🔴 فجوة كبيرة',
+      gmPct>=0.361 ? '✅ توافق مع الرواد' : gmPct>=0.25 ? '⚠️ فجوة مقبولة ('+Math.abs(g1)+'%)' : '🔴 يتطلب مراجعة تسعير',
       gmPct>=0.361 ? 'gap-good' : gmPct>=0.25 ? 'gap-warn' : 'gap-bad'
     ]);
   }
@@ -787,17 +772,17 @@ function calculate(){
     const g2 = gap(ebtPct, 0.228);
     const g3 = gap(ebtPct, 0.15);
     rows.push([
-      'هامش EBITDA مقابل Mueller',
+      'هامش EBITDA مقارنة بالرواد',
       fmt(ebtPct), '22.8%', '—',
       (g2>=0?'+':'')+g2+'%',
-      ebtPct>=0.228 ? '✅ تجاوزت Mueller' : '⚠️ فجوة '+Math.abs(g2)+'%',
+      ebtPct>=0.228 ? '✅ أداء تنافسي عالٍ' : '⚠️ فجوة تشغيلية ('+Math.abs(g2)+'%)',
       ebtPct>=0.228 ? 'gap-good' : ebtPct>=0.15 ? 'gap-warn' : 'gap-bad'
     ]);
     rows.push([
-      'هامش EBITDA مقابل الهدف 15%',
+      'هامش EBITDA مقابل الهدف الإرشادي',
       fmt(ebtPct), '—', '15.0%',
       (g3>=0?'+':'')+g3+'%',
-      ebtPct>=0.15 ? '✅ فوق الحد الأدنى' : '🔴 دون الهدف بـ '+Math.abs(g3)+'%',
+      ebtPct>=0.15 ? '✅ ضمن النطاق الآمن' : '🔴 دون الهدف بـ '+Math.abs(g3)+'%',
       ebtPct>=0.15 ? 'gap-good' : 'gap-bad'
     ]);
   }
@@ -807,7 +792,7 @@ function calculate(){
       'هامش صافي الربح',
       fmt(npmPct), '13.4%', '—',
       (g4>=0?'+':'')+g4+'%',
-      npmPct>=0.134 ? '✅ تجاوزت Mueller' : '⚠️ فجوة '+Math.abs(g4)+'%',
+      npmPct>=0.134 ? '✅ أداء متقدم' : '⚠️ فجوة ('+Math.abs(g4)+'%)',
       npmPct>=0.134 ? 'gap-good' : npmPct>=0.05 ? 'gap-warn' : 'gap-bad'
     ]);
   }
@@ -821,10 +806,10 @@ function calculate(){
   const rec = document.getElementById('recommendation-box');
   let recText = '';
   if(ebt>0){
-    if(ebtPct>=0.20) recText = '🏆 <strong>أداء ممتاز:</strong> هامش EBITDA يتجاوز 20% — المصنع في مصاف الشركات الرائدة. التوصية: التركيز على التوسع وتثبيت الحصة السوقية قبل دخول المنافسين.';
-    else if(ebtPct>=0.15) recText = '✅ <strong>أداء جيد:</strong> هامش EBITDA فوق الحد الأدنى المستهدف. التوصية: دراسة التحول نحو المنتجات ذات القيمة المضافة لرفع الهامش نحو 20%.';
-    else if(ebtPct>=0.10) recText = '⚠️ <strong>يحتاج تحسين:</strong> هامش EBITDA دون الهدف الاستراتيجي. التوصية الفورية: مراجعة تسعير أكبر 3 عقود وتحديد العقود التي تسحب الهوامش للأسفل.';
-    else recText = '🔴 <strong>تنبيه حوكمي:</strong> هامش EBITDA دون 10% يعني أن المصنع يعمل دون تحقيق عوائد كافية لإعادة الاستثمار. مراجعة فورية للتسعير وهيكل التكاليف ضرورة لا خيار.';
+    if(ebtPct>=0.20) recText = '🏆 <strong>مؤشر إيجابي جداً:</strong> هامش EBITDA يعكس متانة تشغيلية ممتازة توازي كبرى الشركات العالمية. يوصى بالتركيز على تعظيم الحصة السوقية.';
+    else if(ebtPct>=0.15) recText = '✅ <strong>مؤشر مستقر:</strong> أداء تشغيلي يقع ضمن النطاق المستهدف. يُنصح بدراسة دمج الحلول التقنية المضافة لرفع معدلات الربحية.';
+    else if(ebtPct>=0.10) recText = '⚠️ <strong>فرصة للتحسين:</strong> الهامش يحتاج دعماً للوصول للمستهدفات المرجعية. يوصى بمراجعة هيكل التسعير لأبرز العقود.';
+    else recText = '🔴 <strong>تنبيه إداري:</strong> الهامش الحالي يشير إلى تحديات في تسعير المنتجات أو كفاءة التشغيل. يتطلب الأمر تدخلاً مباشراً لإعادة تقييم العقود وتكاليف الإنتاج.';
   }
   rec.innerHTML = '<p style="font-size:14px;color:var(--white);line-height:2.1">'+recText+'</p>';
 
